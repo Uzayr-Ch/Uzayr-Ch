@@ -1,246 +1,547 @@
-<!--
-    ========================================================================
-    🚀 REALISTIC & PREMIUM GITHUB PROFILE README (V4)
-    ========================================================================
-    FIXES APPLIED:
-    1. The public `vercel.app` servers for GitHub stats get overloaded and
-       break images. I have switched all your stats and graphs to a private,
-       high-speed server (`sigma-five.vercel.app`) just like your friend used!
-    2. Switched your Name banner back to the reliable Typing SVG because
-       the capsule-render server is currently down.
-    ========================================================================
--->
+<!-- ═══════════════════════════════════════════════════════════════════
+     MUHAMMAD UZAIR WARRAICH — GITHUB PROFILE README (FULL EDITION)
+     Paste into: github.com/Uzayr-Ch/Uzayr-Ch → README.md
+     No extra files, no workflows needed. Everything below is live.
+     ═══════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <!-- NAME BANNER -->
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=45&duration=4000&pause=1000&color=00FFE0&center=true&vCenter=true&width=1000&lines=MUHAMMAD+UZAIR+WARRAICH;AI+%26+ML+DEVELOPER;FULL-STACK+ENGINEER;DATABASE+ARCHITECT" alt="Name Title" />
 
-  <br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=40&duration=3200&pause=900&color=00FFE0&center=true&vCenter=true&width=1000&height=70&lines=Muhammad+Uzair+Warraich;AI+%26+LLM+Engineer;RAG+Pipeline+Builder;FastAPI+Backend+Developer;Computer+Vision+Tinkerer" alt="Muhammad Uzair Warraich"/>
 
-  <!-- SUBTITLE -->
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=500&size=20&duration=3000&pause=1000&color=F700FF&center=true&vCenter=true&width=800&lines=Building+scalable+enterprise+web+applications.;Training+models+that+understand+the+world.;Turning+data+into+meaning,+one+bug+at+a+time." alt="Subtitle SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2600&pause=700&color=F700FF&center=true&vCenter=true&width=900&lines=%24+python+ground_llm.py+--no-hallucinations;%24+fine_tune+--model+mistral+--multilingual;%24+uvicorn+api%3Aapp+--workers+4;%24+yolo+detect+--source+factory_cam.mp4;%24+echo+%22always+a+student%2C+always+building%22" alt="terminal typing"/>
+
+<br/>
+
+<a href="https://uzayr-ch.github.io/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Live-00FFE0?style=for-the-badge&logo=safari&logoColor=black&labelColor=0d1117"/></a>
+<a href="https://www.linkedin.com/in/uzyr-chaudhary/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+<a href="mailto:uzair2145819@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-F700FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+<a href="https://github.com/Uzayr-Ch?tab=followers"><img src="https://img.shields.io/github/followers/Uzayr-Ch?style=for-the-badge&logo=github&label=Followers&color=00FFE0&labelColor=0d1117"/></a>
+<img src="https://komarev.com/ghpvc/?username=Uzayr-Ch&style=for-the-badge&color=F700FF&label=PROFILE+VIEWS"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/PIEAS-BS_CIS_'27-00FFE0?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/CGPA-3.62_%2F_4.00-F700FF?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Internships-2-00FFE0?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Based_in-Rawalpindi%2C_PK-F700FF?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Status-Open_to_AI_roles-00FFE0?style=flat-square&labelColor=0d1117"/>
+
 </div>
 
-<br>
+> [!TIP]
+> **Open to AI / LLM engineering and backend roles & collaborations.** Final year at PIEAS, graduating 2027.
+> Fastest way to reach me → [uzair2145819@gmail.com](mailto:uzair2145819@gmail.com)
+
+---
+
+## 📑 Contents
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+[`whoami`](#whoami) · [`now`](#now) · [`training history`](#training) · [`career log`](#career) · [`flagship build`](#flagship) · [`projects`](#projects) · [`evaluation`](#evaluation) · [`skills tree`](#skills) · [`capability map`](#capability) · [`stack`](#stack) · [`certifications`](#certifications) · [`live stats`](#live-stats) · [`citation`](#citation)
+
 </div>
 
 ---
 
-<h2 align="center">⚡ // SYSTEM.IDENTITY: INITIALIZING...</h2>
+<a id="whoami"></a>
 
-```console
-root@uzair-machine:~$ ./display_profile.sh
-[+] Loading Developer Profile...
-[+] Identity Verified.
+## 🧑‍💻 `whoami`
 
-> NAME          : Muhammad Uzair Warraich
-> EDUCATION     : BS Computer Science @ PIEAS
-> LOCATION      : Rawalpindi, Pakistan
-> INTERESTS     : Deep Learning, Computer Vision, ASP.NET Web Forms, Database Design
-> CURRENT FOCUS : "Architecting scalable web solutions and fine-tuning ML models."
+```bash
+uzair@pieas:~$ neofetch --profile
+```
+```yaml
+user:          Muhammad Uzair Warraich
+os:            BS Computer & Information Sciences @ PIEAS, Islamabad
+uptime:        Final year (Sep 2023 – May 2027) · CGPA 3.62 / 4.00
+kernel:        Python · PyTorch · FastAPI
+shell:         LLMs · RAG · Fine-tuning · Computer Vision
+experience:
+  - AIgilityX Arabia LLC FZ   →  AI Backend Intern   (Jul – Aug 2026, Hybrid)
+  - NASTP Alpha · SDH Alpha   →  AI Intern           (6 weeks, On-site)
+packages:      ChromaDB · Ollama · Groq · Supabase · FAISS · YOLOv8 · React 18
+languages:     Python · C++ · Java · SQL
+spoken:        English (professional) · Urdu (native)
+location:      Rawalpindi, Pakistan
+motto:         "Always a student, always building."
 ```
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
+I build AI systems across the whole stack — how a model actually behaves, the data feeding it, the API around it, and the dashboard someone ends up looking at. My favourite problem: **making LLMs specific instead of generic.**
 
 ---
 
-<!-- MASSIVE PORTFOLIO HIGHLIGHT -->
-<h2 align="center">🌐 // MY LIVE PORTFOLIO</h2>
+<a id="now"></a>
 
-<p align="center"><i>Explore my interactive developer showcase, built from scratch with Vite and Vanilla JS.</i></p>
+## 📋 `git status` — Now · Next · Done
 
-<div align="center">
-  <a href="https://uzayr-ch.github.io/Portfolio">
-    <img src="https://img.shields.io/badge/CLICK_HERE_TO_VISIT_MY_LIVE_PORTFOLIO-00FFE0?style=for-the-badge&logo=safari&logoColor=black" alt="Live Portfolio" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
+| 🟢 Now | 🟡 Next | ✅ Done |
+|:--|:--|:--|
+| Final year at PIEAS | Full-time AI / LLM role | Mistral fine-tuning @ AIgilityX |
+| Polishing RAG & agent projects | Graduation, May 2027 | QMS RAG engine @ NASTP Alpha |
+| Deepening LLM evaluation | More open-source work | YOLOv8 safety monitor |
+| | | CBIR · E-learning agents · Crop CNN |
 
 ---
 
-<h2 align="center">🛠️ // MY TECH STACK</h2>
+<a id="training"></a>
 
-<p align="center"><i>Languages and tools I am currently learning and using in my projects.</i></p>
+## 📈 Training history
+
+```mermaid
+timeline
+    title Training run
+    section Pre-training
+        2021 – 2023 : FSc Pre-Engineering : Punjab Group of Colleges : 991 / 1100
+    section Base model
+        Sep 2023 : PIEAS · BS CIS : AI, ML, CV, Deep Learning : Parallel Programming (CUDA, OpenMP)
+    section Fine-tuning
+        NASTP Alpha : AI Intern : RAG · ChromaDB · Llama-3 · FastAPI
+        Jul 2026 : AIgilityX Arabia : Mistral fine-tuning · Supabase
+    section Release
+        May 2027 : Graduation : CGPA 3.62
+```
+
+<details>
+<summary><b>📚 Relevant coursework (training data)</b></summary>
+<br/>
+
+| Track | Courses |
+|:--|:--|
+| 🤖 AI / ML | Artificial Intelligence · Machine Learning Fundamentals · Deep Learning Foundations · Computer Vision |
+| ⚙️ Systems | Parallel & Distributed Programming (CUDA, OpenMP, Pthreads) · Database Management Systems |
+| 🧱 Foundations | Data Structures & Algorithms · Object-Oriented Programming |
+| 📐 Math | Probability & Statistics · Linear Algebra for Computing |
+
+</details>
+
+---
+
+<a id="career"></a>
+
+## 🌳 Career — `git log --graph`
+
+```mermaid
+gitGraph
+    commit id: "FSc 991/1100"
+    commit id: "Joined PIEAS"
+    commit id: "AI + ML + CV"
+    branch nastp-alpha
+    checkout nastp-alpha
+    commit id: "ChromaDB RAG"
+    commit id: "Rule engine"
+    commit id: "100% ISO"
+    checkout main
+    merge nastp-alpha id: "AI Intern"
+    branch aigilityx
+    checkout aigilityx
+    commit id: "Data cleaning"
+    commit id: "Mistral tune"
+    commit id: "Supabase panels"
+    checkout main
+    merge aigilityx id: "AI Backend"
+    commit id: "Final year" type: HIGHLIGHT
+    commit id: "Grad 2027" tag: "v1.0"
+```
+
+### 📜 Experience log
+
+<details open>
+<summary><b>🏢 AIgilityX Arabia LLC FZ</b> · <code>AI Backend Intern</code> · Jul – Aug 2026 (8 weeks) · Hybrid</summary>
+<br/>
+
+*AI strategy and applied AI solutions company*
+
+- Sourced, collected and cleaned datasets for a **multilingual LLM fine-tuning** pipeline, with preprocessing and quality checks before training
+- Contributed to fine-tuning a **Mistral-based** multilingual LLM as part of the company's model customization work
+- Built backend control panels and internal dashboards on **Supabase** for data management and monitoring
+- Worked within an AI and backend team on data-pipeline and application-layer tasks
+
+`Mistral` `LLM fine-tuning` `Supabase` `Data pipelines`
+
+</details>
+
+<details open>
+<summary><b>🛰️ NASTP Alpha · Software Development Division (SDH Alpha)</b> · <code>AI Intern</code> · 6 weeks · On-site, Rawalpindi</summary>
+<br/>
+
+*National Aerospace Science & Technology Park* — built the **Automated QMS Engine** (see [flagship build](#flagship)).
+
+- Designed a **controlled RAG pipeline** grounding every clause in real operational data and the exact ISO 9001:2015 wording
+- **ChromaDB** semantic clause retrieval + a deterministic Python rule engine for the clause applicability matrix
+- **Fact/prose separation** — Python renders every auditable fact; a local quantized **Llama-3** (Ollama) drafts prose only
+- **FastAPI** backend (11 async routers, SQLAlchemy, SQLite/PostgreSQL) + **React 18 / Vite / Tailwind** review UI
+- Two-layer QA with up to 3 self-critique retries; multi-tenant isolation with an HTTP 403 tenant guard
+
+`FastAPI` `ChromaDB` `Llama-3` `Ollama` `Groq` `React 18` `SQLAlchemy`
+
+</details>
+
+---
+
+<a id="flagship"></a>
+
+## 🚀 Flagship build — Automated QMS Engine
+
+> Built at **NASTP Alpha**. Generates audit-ready **ISO 9001:2015** quality-management documents in **under 60 seconds**.
+
+### 🧠 The core rule
+
+```math
+\text{Document} \;=\; \underbrace{\text{Python}(\text{facts})}_{\text{deterministic, auditable}} \;+\; \underbrace{\text{LLM}(\text{prose} \mid \text{retrieved clauses})}_{\text{constrained, human-reviewed}}
+```
+
+### 🔄 Pipeline
+
+```mermaid
+flowchart LR
+    A[("Org data")] --> C
+    B[["ISO 9001:2015 text"]] --> C
+    C{{"ChromaDB<br/>semantic retrieval"}} --> D["Python rule engine<br/>29 mandatory + 5 conditional"]
+    D --> E["Llama-3 via Ollama<br/>prose only"]
+    E --> F{"2-layer QA<br/>rules + LLM audit"}
+    F -- "retry ≤ 3" --> E
+    F -- pass --> G["Human diff review"]
+    G --> H[/"PDF · Markdown export"/]
+
+    classDef py fill:#0d1117,stroke:#00FFE0,color:#00FFE0,stroke-width:2px
+    classDef llm fill:#0d1117,stroke:#F700FF,color:#F700FF,stroke-width:2px
+    class A,B,C,D,G,H py
+    class E,F llm
+```
+
+### 📊 By the numbers
+
+| ⏱️ Speed | 📘 Coverage | ⚙️ Clause matrix | 🔁 Self-critique | 🔒 Isolation | 🌐 External APIs in prod |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| **< 60 s** | **100%** · ch. 4 → 10 | **29 + 5** in Python | **≤ 3** retries | **HTTP 403** guard | **0** |
+
+<details>
+<summary><b>🧰 Full tech breakdown</b></summary>
+<br/>
+
+| Layer | Tech |
+|:--|:--|
+| Backend | FastAPI · Python 3.11/3.12 · 11 async REST routers · SQLAlchemy ORM |
+| Storage | SQLite / PostgreSQL · ChromaDB (embedded ISO clauses) |
+| LLM | Quantized Llama-3 via Ollama (production) · Groq Cloud (testing) |
+| Frontend | React 18 · Vite · TailwindCSS · side-by-side diff review |
+| Quality | Deterministic rule checks + LLM semantic audit · self-critique loop |
+| Security | Multi-tenant isolation · per-request tenant guard → HTTP 403 |
+
+</details>
+
+---
+
+<a id="projects"></a>
+
+## 🧠 Projects
+
+```mermaid
+xychart-beta
+    title "Results across projects (%)"
+    x-axis ["ISO coverage", "Crop CNN acc.", "CBIR latency cut", "Retention gain"]
+    y-axis "percent" 0 --> 100
+    bar [100, 94, 40, 25]
+```
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🦺 Factory Compliance & AI Safety Monitor
+Detects workplace safety violations from surveillance video, classifies severity with context, auto-escalates real-time alerts, and keeps **cryptographically verifiable** audit logs. Streamlit dashboard for live monitoring, analytics and compliance reports.
+
+<img src="https://img.shields.io/badge/YOLOv8-111?style=flat-square"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🖼️ Content-Based Image Retrieval
+High-performance image search using **ResNet50** and **Vision Transformer** features, cosine & Euclidean similarity, and **FAISS** indexing — **40% lower search latency** on large datasets.
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/> <img src="https://img.shields.io/badge/ViT-ResNet50-555?style=flat-square"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Adaptive E-Learning System
+**6 autonomous agents** on a Belief-Desire-Intention architecture. Bayesian Knowledge Tracing + LLMs model each learner; forgetting-curve scheduling gives **+25% long-term retention**.
+
+<img src="https://img.shields.io/badge/Multi--Agent-BDI-8B5CF6?style=flat-square"/> <img src="https://img.shields.io/badge/BKT-Bayesian-555?style=flat-square"/> <img src="https://img.shields.io/badge/LLMs-412991?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 Crop Disease Detection
+**VGG19** classifier trained on **10,000+** images, reaching **94% accuracy** through augmentation and preprocessing, generalizing across multiple crop species.
+
+<img src="https://img.shields.io/badge/VGG19-111?style=flat-square"/> <img src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square"/> <img src="https://img.shields.io/badge/Image_Processing-555?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<a id="evaluation"></a>
+
+## 📊 Evaluation results
+
+| Benchmark | Project | Metric | Score |
+|:--|:--|:--|--:|
+| ISO 9001:2015 coverage | Automated QMS Engine | clauses covered, ch. 4–10 | **100%** |
+| Document generation | Automated QMS Engine | time per document set | **< 60 s** |
+| Production dependency | Automated QMS Engine | external API calls | **0** |
+| Crop disease classification | VGG19 · 10k+ images | accuracy | **94%** |
+| Image retrieval | CBIR · ResNet50 + ViT + FAISS | latency reduction | **40%** |
+| Adaptive learning | 6 BDI agents · BKT | long-term retention gain | **+25%** |
+| Academic | PIEAS · BS CIS | CGPA | **3.62 / 4.00** |
+
+---
+
+<a id="skills"></a>
+
+## 🌲 `tree skills/`
+
+```mermaid
+mindmap
+  root((Uzair))
+    LLMs
+      RAG pipelines
+      Mistral fine-tuning
+      Ollama and Groq
+      Prompt engineering
+      Vector embeddings
+    Computer vision
+      YOLOv8
+      ResNet50 and ViT
+      VGG19
+      OpenCV
+    Backend
+      FastAPI
+      SQLAlchemy
+      REST and SSE
+      Async APIs
+    Data
+      PostgreSQL
+      ChromaDB
+      FAISS
+      Supabase
+    Frontend
+      React 18
+      Vite
+      Tailwind
+    Parallel
+      CUDA
+      OpenMP
+      Pthreads
+```
+
+<details>
+<summary><b>📂 Text version</b></summary>
+
+```text
+skills/
+├── 🤖 ai-ml/
+│   ├── deep-learning ........ PyTorch, neural networks
+│   ├── computer-vision ...... YOLOv8, ResNet50, ViT, VGG19, OpenCV
+│   ├── llm/
+│   │   ├── fine-tuning ...... Mistral (multilingual)
+│   │   ├── rag .............. ChromaDB, FAISS, vector embeddings
+│   │   ├── inference ........ Ollama (local), Groq Cloud
+│   │   └── prompt-engineering
+│   └── classical ............ Scikit-learn, NumPy, Pandas, feature engineering
+├── ⚙️ backend/
+│   ├── FastAPI, SQLAlchemy ORM
+│   └── REST API design, async & SSE streaming
+├── 🗄️ data/
+│   └── PostgreSQL, SQLite, SQL Server, ChromaDB, Supabase
+├── 🎨 frontend/
+│   └── React 18, Vite, TailwindCSS
+├── ⚡ parallel/
+│   └── CUDA, OpenMP, Pthreads
+└── 🛠️ tools/
+    └── Git, GitHub, VS Code, Visual Studio, Jupyter
+```
+
+</details>
+
+---
+
+<a id="capability"></a>
+
+## 🎯 Capability map
+
+```mermaid
+quadrantChart
+    title Depth vs production use
+    x-axis "Learning" --> "Deep expertise"
+    y-axis "Coursework" --> "Shipped in production"
+    quadrant-1 "Core strengths"
+    quadrant-2 "Used on the job"
+    quadrant-3 "Exploring"
+    quadrant-4 "Strong in projects"
+    "RAG pipelines": [0.85, 0.88]
+    "FastAPI": [0.78, 0.82]
+    "LLM fine-tuning": [0.62, 0.72]
+    "Supabase": [0.48, 0.70]
+    "React 18": [0.45, 0.62]
+    "PyTorch": [0.80, 0.40]
+    "YOLOv8": [0.70, 0.30]
+    "CUDA / OpenMP": [0.40, 0.18]
+```
+
+---
+
+<a id="stack"></a>
+
+## 🛠️ Stack
 
 <div align="center">
 
-<h4 align="center">🧠 Languages</h4>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> 
-<img src="https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dot-net&logoColor=white"/> 
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/> 
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/> 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=py,cpp,java,mysql&theme=dark"/>
 
-<br><br>
-
-<h4 align="center">🤖 AI & Machine Learning</h4>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> 
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/> 
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> 
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
+<br/>
+<img src="https://img.shields.io/badge/Mistral-FF7000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Llama--3-0467DF?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
-<br><br>
+**Backend & Data**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,supabase&theme=dark"/>
+<br/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
-<h4 align="center">🌐 Web Development</h4>
-<img src="https://img.shields.io/badge/ASP.NET_Framework-512BD4?style=for-the-badge&logo=dot-net&logoColor=white"/> 
-<img src="https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white"/> 
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/> 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark"/>
 
-<br><br>
+**Parallel & Tools**<br/>
+<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenMP-555555?style=for-the-badge"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark"/>
 
-<h4 align="center">🗄️ Databases & Architecture</h4>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/> 
-<img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white"/> 
-<img src="https://img.shields.io/badge/ADO.NET-512BD4?style=for-the-badge&logo=dot-net&logoColor=white"/> 
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/> 
-<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=white"/> 
-<img src="https://img.shields.io/badge/RBAC_Architecture-F700FF?style=for-the-badge"/>
-
-<br><br>
-
-<h4 align="center">🛠️ Tools & Environments</h4>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> 
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white"/> 
-<img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white"/> 
-<img src="https://img.shields.io/badge/Jupyter-F37726?style=for-the-badge&logo=jupyter&logoColor=white"/>
-
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 </div>
 
 ---
 
-<h2 align="center">📁 // LAB PROJECTS & DEVELOPMENT (ASP.NET / VB.NET)</h2>
+<a id="certifications"></a>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">🎯 Survey System</h3>
-      <p align="center"><i>A dynamic survey platform.</i></p>
-      <ul>
-        <li><b>Stack:</b> ASP.NET, VB.NET, SQL Server</li>
-        <li><b>Features:</b> Dynamic UI generation for questions, User Controls, Custom DB Helpers.</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🎓 Quiz System</h3>
-      <p align="center"><i>Secure academic testing portal.</i></p>
-      <ul>
-        <li><b>Stack:</b> ASP.NET, VB.NET, SQL Server</li>
-        <li><b>Features:</b> RBAC (Admin, Teacher, Student), Master Pages, session security.</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🍽️ Restaurant App</h3>
-      <p align="center"><i>Food service management.</i></p>
-      <ul>
-        <li><b>Stack:</b> ASP.NET, VB.NET, SQL Server</li>
-        <li><b>Features:</b> Authentication, dynamic ordering menus, ADO.NET integration.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+## 🏅 Certifications
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
+| | Certification | Issuer |
+|:-:|:--|:--|
+| <img src="https://img.shields.io/badge/-4285F4?style=flat-square&logo=google&logoColor=white"/> | **Google AI Professional Certificate** — AI fundamentals, planning, research & writing with AI | Coursera / Google |
+| <img src="https://img.shields.io/badge/-412991?style=flat-square&logo=openai&logoColor=white"/> | **Prompt Engineering with OpenAI** | Cognitive Class AI |
+| <img src="https://img.shields.io/badge/-03EF62?style=flat-square&logo=datacamp&logoColor=black"/> | **Working with the OpenAI API** | DataCamp |
+| <img src="https://img.shields.io/badge/-03EF62?style=flat-square&logo=datacamp&logoColor=black"/> | **Understanding Machine Learning** | DataCamp |
+| <img src="https://img.shields.io/badge/-03EF62?style=flat-square&logo=datacamp&logoColor=black"/> | **Understanding AI** | DataCamp |
+| <img src="https://img.shields.io/badge/-03EF62?style=flat-square&logo=datacamp&logoColor=black"/> | **Intermediate Python** | DataCamp |
+| <img src="https://img.shields.io/badge/-03EF62?style=flat-square&logo=datacamp&logoColor=black"/> | **Intermediate SQL** | DataCamp |
+| <img src="https://img.shields.io/badge/-03EF62?style=flat-square&logo=datacamp&logoColor=black"/> | **Data Manipulation with pandas** | DataCamp |
 
 ---
-<h2 align="center">🧠 // AI & MACHINE LEARNING EXPERIMENTS</h2>
 
-<table align="center" width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">🖼️ CBIR System</h3>
-      <p align="center"><i>Content-Based Image Retrieval</i></p>
-      <ul>
-        <li><b>Stack:</b> Python, PyTorch, OpenCV, FAISS</li>
-        <li><b>Focus:</b> Feature extraction (ResNet50, ViT) and high-speed similarity matching.</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🤖 Adaptive E-Learning</h3>
-      <p align="center"><i>BDI Agent Architecture</i></p>
-      <ul>
-        <li><b>Stack:</b> Python, LLMs, Rule-Based Agents</li>
-        <li><b>Focus:</b> Autonomous coordinator agents modeling student knowledge via forgetting curves.</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🌾 Crop Disease Detection</h3>
-      <p align="center"><i>Agricultural Diagnostics CNN</i></p>
-      <ul>
-        <li><b>Stack:</b> PyTorch, Computer Vision</li>
-        <li><b>Focus:</b> Training a VGG19 deep learning model to achieve 94%+ classification accuracy.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<a id="live-stats"></a>
+
+## 📊 Live GitHub stats
+
+> [!NOTE]
+> Every card below is pulled live from my GitHub account and refreshes on its own — nothing here is hard-coded.
+
+### 🟩 Contribution calendar — every day I shipped something
 
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<a href="https://github.com/Uzayr-Ch"><img src="https://ghchart.rshah.org/00FFE0/Uzayr-Ch" alt="Uzair's GitHub contribution calendar" width="100%"/></a>
+</div>
+
+### 🔥 Streak — total contributions, current streak, longest streak
+
+<div align="center">
+<img src="https://streak-stats.demolab.com/?user=Uzayr-Ch&hide_border=true&background=0d1117&stroke=00FFE0&ring=F700FF&fire=F700FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FFE0&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak"/>
+</div>
+
+### 📈 Profile overview — contributions this year, repos, join date
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Uzayr-Ch&theme=tokyonight&bg_color=0d1117" alt="Profile details" width="100%"/>
+</div>
+
+### ⚡ Commits, PRs, issues, stars & rank
+
+<div align="center">
+<img src="https://github-stats-extended.vercel.app/api?username=Uzayr-Ch&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&hide_border=true&bg_color=0d1117&title_color=00FFE0&icon_color=F700FF&text_color=c9d1d9&ring_color=00FFE0" height="190" alt="GitHub stats"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&langs_count=8&hide=jupyter%20notebook&hide_border=true&bg_color=0d1117&title_color=00FFE0&text_color=c9d1d9" height="190" alt="Top languages"/>
+</div>
+
+### 🧮 Commits & languages, broken down
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Uzayr-Ch&theme=tokyonight&bg_color=0d1117" height="165" alt="Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Uzayr-Ch&theme=tokyonight&bg_color=0d1117&exclude=Jupyter%20Notebook" height="165" alt="Repos per language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Uzayr-Ch&theme=tokyonight&bg_color=0d1117&exclude=Jupyter%20Notebook" height="165" alt="Most commit language"/>
+</div>
+
+### 🕐 When I code — commits by hour (Pakistan time)
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Uzayr-Ch&theme=tokyonight&bg_color=0d1117&utcOffset=5" alt="Productive time" width="60%"/>
+</div>
+
+### 📌 Featured repo
+
+<div align="center">
+<a href="https://github.com/Uzayr-Ch/Portfolio"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Uzayr-Ch&repo=Portfolio&hide_border=true&bg_color=0d1117&title_color=00FFE0&icon_color=F700FF&text_color=c9d1d9" alt="Portfolio repo"/></a>
 </div>
 
 ---
 
-<h2 align="center">📊 // GITHUB ANALYTICS</h2>
+## ⚠️ Known limitations
 
-<div align="center">
-  <!-- STATS WITH HIGH SPEED SERVER -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Uzayr-Ch&show_icons=true&theme=tokyonight&hide_border=true&title_color=00FFE0&icon_color=F700FF&text_color=FFFFFF" height="195" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&theme=tokyonight&hide_border=true&title_color=00FFE0&text_color=FFFFFF&langs_count=8&hide=jupyter%20notebook" height="195" />
-</div>
-
-<br>
-
-<div align="center">
-  <!-- ACTIVITY STREAK (High Speed Server) -->
-  <img src="https://github-readme-streak-stats-sigma-five.vercel.app/?user=Uzayr-Ch&theme=tokyonight&hide_border=true&stroke=00FFE0&ring=F700FF&fire=F700FF" alt="GitHub Streak" />
-</div>
-
-<br>
-
-<div align="center">
-  <!-- TROPHIES -->
-  <img src="https://github-profile-trophy.vercel.app/?username=Uzayr-Ch&theme=tokyonight&no-frame=true&margin-w=15&column=7" alt="GitHub Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
+> [!WARNING]
+> - May over-engineer a validation layer when a simple `if` would do
+> - Refuses to let an LLM generate a date, a signature, or a document number
+> - Performance degrades without chai ☕
 
 ---
 
-<h2 align="center">📫 // LET'S CONNECT</h2>
+<a id="citation"></a>
+
+## 📚 Citation
+
+If this profile helped your hiring pipeline, please cite:
+
+```bibtex
+@engineer{warraich2027,
+  author    = {Muhammad Uzair Warraich},
+  title     = {Grounded LLMs, Fast APIs, and Models That Ship},
+  school    = {Pakistan Institute of Engineering and Applied Sciences},
+  year      = {2027},
+  note      = {AI Backend Intern @ AIgilityX Arabia; AI Intern @ NASTP Alpha},
+  email     = {uzair2145819@gmail.com},
+  url       = {https://uzayr-ch.github.io/Portfolio}
+}
+```
+
+---
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-uzair2145819@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uzair2145819@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Uzair_Warraich-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uzyr-chaudhary/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-uzayr--ch.github.io-00FFE0?style=for-the-badge&logo=safari&logoColor=black)](https://uzayr-ch.github.io/Portfolio)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1500&color=00FFE0&center=true&vCenter=true&width=700&lines=%24+git+commit+-m+%22always+a+student%2C+always+building%22;%24+exit+%E2%80%94+thanks+for+stopping+by+%E2%9C%A8" alt="footer"/>
+
+<sub>⭐ If something here was useful, star a repo — thanks for visiting!</sub>
 
 </div>
-
-<br>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Uzayr-Ch&style=for-the-badge&color=F700FF&label=PROFILE+VIEWS+" />
-</div>
-
-<p align="center">✨ <i>"Always a student, always building."</i> ✨</p>
