@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080F1D"/>
+      <stop offset=".55" stop-color="#10243D"/>
+      <stop offset="1" stop-color="#07333A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#48D6C8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8BB9D8" stroke-opacity=".09"/>
+    </pattern>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="330" rx="20" fill="url(#grid)"/>
+
+  <g stroke="url(#accent)" stroke-width="1.5" fill="none" opacity=".8">
+    <path d="M820 65L930 110L1050 65L1130 130L1050 210L930 170L820 230L750 150Z"/>
+    <path d="M930 110L930 170M1050 65L1050 210M820 65L820 230M750 150L1130 130"/>
+    <path d="M820 65L1050 210M930 110L820 230M1050 65L930 170"/>
+  </g>
+
+  <g fill="#58A6FF" filter="url(#glow)">
+    <circle cx="820" cy="65" r="5"/>
+    <circle cx="930" cy="110" r="5"/>
+    <circle cx="1050" cy="65" r="5"/>
+    <circle cx="1130" cy="130" r="5"/>
+    <circle cx="1050" cy="210" r="5"/>
+    <circle cx="930" cy="170" r="5"/>
+    <circle cx="820" cy="230" r="5"/>
+    <circle cx="750" cy="150" r="5"/>
+  </g>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="75" y="66" font-size="15" fill="#48D6C8" letter-spacing="4" font-weight="bold">ENGINEERING / PROFILE 001</text>
+
+    <text x="72" y="140" font-size="49" fill="#F0F6FC" font-weight="700">Muhammad Uzair</text>
+    <text x="72" y="195" font-size="49" fill="#F0F6FC" font-weight="700">Warraich</text>
+
+    <rect x="76" y="219" width="62" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="76" y="260" font-size="20" fill="#B7C9DC">AI &amp; LLM Engineering  ·  Backend Development</text>
+
+    <text x="76" y="296" font-size="13" fill="#7F9BB5" font-family="Consolas,monospace">$ build --learn --validate --ship</text>
+  </g>
+
+  <g font-family="Consolas,monospace" font-size="12" fill="#8CA8C2">
+    <text x="890" y="260">architecture: multi-agent</text>
+    <text x="890" y="282">pipeline: RAG</text>
+    <text x="890" y="304">principle: evidence-first</text>
+  </g>
+
+  <rect x=".75" y=".75" width="1198.5" height="328.5" rx="19" fill="none" stroke="#7FB4D8" stroke-opacity=".3"/>
+</svg>
