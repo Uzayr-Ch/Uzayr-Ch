@@ -28,7 +28,7 @@
 I am a final-year student at the Pakistan Institute of Engineering and Applied Sciences (PIEAS). I like building AI systems end to end: the model, the data feeding it, the API around it, and the screen someone ends up looking at. My favourite problem is making LLMs specific instead of generic, by grounding them in real data and keeping facts in code.
 
 ```yaml
-education:   BS Computer & Information Sciences, PIEAS (Sep 2023 - May 2027)
+education:   BS Computer & Information Sciences, PIEAS (Sep 2023 - May 2027), CGPA 3.63 / 4.00
 focus:       LLMs, RAG, backend APIs, computer vision
 languages:   Python, C++, Java, SQL
 tools:       FastAPI, SQLAlchemy, ChromaDB, Ollama, Groq, Supabase, PyTorch, TensorFlow, React
