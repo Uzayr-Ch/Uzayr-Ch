@@ -48,13 +48,7 @@ I'm a final-year **BS Computer & Information Sciences student at Pakistan Instit
 
 My interests lie in developing intelligent applications, designing multi-agent workflows, integrating LLMs with real-world systems, and building reliable backend architectures.
 
-**Areas of interest**
-
-- Artificial Intelligence & Machine Learning
-- Large Language Models and RAG
-- Hierarchical Multi-Agent Systems
-- Backend Engineering and API Development
-- Computer Vision and Intelligent Applications
+**Areas of interest:** Artificial Intelligence & Machine Learning · Large Language Models and RAG · Hierarchical Multi-Agent Systems · Backend Engineering and API Development · Computer Vision and Intelligent Applications
 
 <br clear="right"/>
 
@@ -62,126 +56,81 @@ My interests lie in developing intelligent applications, designing multi-agent w
 
 ## EXPERIENCE
 
-### AI Backend Intern
-**AIgilityX Arabia LLC FZ** · Hybrid
+<table>
+<tr>
+<td valign="top">
 
-<sub>July 2026 – August 2026 · 8 Weeks</sub>
+**AI Backend Intern** · AIgilityX Arabia LLC FZ · Hybrid<br/>
+<sub>July 2026 – August 2026 · 8 weeks</sub>
 
-- Contributed to backend development for AI-driven applications using Supabase.
-- Worked on multilingual dataset preparation and quality checks for LLM fine-tuning workflows.
-- Contributed to a Mistral-based fine-tuning workflow.
-- Helped develop backend control panels and dashboards.
-
-<sub>TECHNOLOGIES</sub>
+Contributed to backend development for AI-driven applications using Supabase, prepared multilingual datasets and ran quality checks for LLM fine-tuning workflows, contributed to a Mistral-based fine-tuning workflow, and helped develop backend control panels and dashboards.
 
 `Python` `Supabase` `Mistral` `LLM Fine-tuning` `Data Processing`
 
----
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-### AI Intern
-**NASTP Alpha · Software Development Division** · On-site
+**AI Intern** · NASTP Alpha, Software Development Division · On-site<br/>
+<sub>July 2026 – August 2026 · 6 weeks</sub>
 
-<sub>July 2026 – August 2026 · 6 Weeks</sub>
-
-Worked on an **ISO 9001:2015-aligned Quality Management System (QMS)**.
-
-- Contributed to a controlled Retrieval-Augmented Generation pipeline using ChromaDB.
-- Worked on a deterministic Python clause-applicability rule engine.
-- Integrated Llama 3 through Ollama for AI-assisted drafting.
-- Worked with FastAPI backend services and a React-based review interface.
-- Contributed to SQLAlchemy integration and multi-tenant application controls.
-
-<sub>TECHNOLOGIES</sub>
+Worked on an **ISO 9001:2015-aligned Quality Management System (QMS)**: contributed to a controlled Retrieval-Augmented Generation pipeline using ChromaDB, worked on a deterministic Python clause-applicability rule engine, integrated Llama 3 through Ollama for AI-assisted drafting, worked with FastAPI backend services and a React-based review interface, and contributed to SQLAlchemy integration and multi-tenant application controls.
 
 `Python` `FastAPI` `ChromaDB` `Ollama` `Llama 3` `React` `SQLAlchemy`
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## FEATURED PROJECTS
 
-<div align="center">
-<sub>01 — FLAGSHIP ENGINEERING PROJECTS</sub>
-</div>
+<table>
+<tr>
+<td valign="top">
 
-### 01. Automated QMS Engine
-
-<sub>AI-ASSISTED QUALITY MANAGEMENT SYSTEM</sub>
+**Automated QMS Engine** · <sub>AI-ASSISTED QUALITY MANAGEMENT SYSTEM</sub>
 
 An AI-assisted Quality Management System designed around ISO 9001:2015 workflows, combining controlled document retrieval with deterministic rule-based processing.
 
-**Core engineering components**
+**Built with:** Controlled RAG for document retrieval · a deterministic Python rule engine for clause applicability · Llama 3 for drafting assistance · human review and approval in the workflow · an API-driven backend with database integration.
 
-- **Controlled RAG:** Retrieves relevant QMS documents and supporting context.
-- **Rule Engine:** Applies deterministic Python logic for clause applicability.
-- **LLM Integration:** Uses Llama 3 for drafting assistance.
-- **Human Review:** Keeps review and approval within the workflow.
-- **Backend Architecture:** API-driven application with database integration.
-
-**Technology stack**
-
-<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square"/>
 <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square"/>
-</p>
 
----
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-### 02. Adaptive E-Learning System
-
-<sub>INTELLIGENT MULTI-AGENT LEARNING PLATFORM</sub>
+**Adaptive E-Learning System** · <sub>INTELLIGENT MULTI-AGENT LEARNING PLATFORM</sub>
 
 An adaptive learning system that adjusts learning and revision activities according to the learner's estimated knowledge state.
 
-**Core engineering components**
+**Built with:** six autonomous agents organized around a Belief-Desire-Intention (BDI) architecture · Bayesian Knowledge Tracing (BKT) to estimate concept mastery · LLM-based interaction · forgetting-curve-inspired scheduling for revision.
 
-- **Multi-Agent Architecture:** Six autonomous agents organized around a Belief-Desire-Intention (BDI) architecture.
-- **Knowledge Modelling:** Bayesian Knowledge Tracing (BKT) estimates concept mastery.
-- **Intelligent Interaction:** LLM-based interaction supports the learning experience.
-- **Adaptive Revision:** Forgetting-curve-inspired scheduling helps organize revision activities.
-
-**Key concepts**
-
-<p>
 <img src="https://img.shields.io/badge/Multi--Agent-1F6FEB?style=flat-square"/>
 <img src="https://img.shields.io/badge/BDI-6E40C9?style=flat-square"/>
 <img src="https://img.shields.io/badge/Bayesian_Knowledge_Tracing-238636?style=flat-square"/>
 <img src="https://img.shields.io/badge/LLMs-34495E?style=flat-square"/>
-</p>
 
----
+</td>
+</tr>
+</table>
 
-## OTHER PROJECTS
+### Other projects
 
-<details>
-<summary><b>Factory Compliance & AI Safety Monitor</b></summary>
-
-Computer-vision-based workplace safety monitoring concept using object detection and video processing to identify potential safety violations and surface alerts through a dashboard.
-
-`YOLOv8` `OpenCV` `Streamlit` `SQLite`
-
-</details>
-
-<details>
-<summary><b>Content-Based Image Retrieval (CBIR)</b></summary>
-
-Image-search system exploring deep visual features, similarity measures, and efficient nearest-neighbour retrieval.
-
-`ResNet50` `Vision Transformer` `FAISS` `PyTorch` `OpenCV`
-
-</details>
-
-<details>
-<summary><b>Crop Disease Detection</b></summary>
-
-Image-classification project exploring deep learning for identifying crop-disease categories from image data.
-
-`VGG19` `Deep Learning` `Image Processing`
-
-</details>
+| Project | What it is | Stack |
+|:--|:--|:--|
+| **Factory Compliance & AI Safety Monitor** | Computer-vision workplace safety monitoring concept: detects potential violations in video and surfaces alerts on a dashboard | `YOLOv8` `OpenCV` `Streamlit` `SQLite` |
+| **Content-Based Image Retrieval** | Image search exploring deep visual features, similarity measures and efficient nearest-neighbour retrieval | `ResNet50` `ViT` `FAISS` `PyTorch` |
+| **Crop Disease Detection** | Image classification of crop-disease categories with deep learning | `VGG19` `Deep Learning` |
 
 ---
 
@@ -193,19 +142,9 @@ Image-classification project exploring deep learning for identifying crop-diseas
 
 </div>
 
-### Hierarchical Multi-Agent System for QS Ranking Decision Support
+**Hierarchical Multi-Agent System for QS Ranking Decision Support**
 
-Developing a hierarchical multi-agent system to structure evidence-based planning around QS university ranking indicators.
-
-**System architecture**
-
-- Nine indicator-focused agents, each responsible for a QS ranking indicator.
-- Three coordinating clusters with dedicated cluster leads.
-- Higher-level agents review and consolidate recommendations.
-- Evidence traceability and numerical-claim validation.
-- Evaluation of recommendation reliability and system behaviour.
-
-**Research focus**
+Developing a hierarchical multi-agent system to structure evidence-based planning around QS university ranking indicators: nine indicator-focused agents (one per QS indicator), three coordinating clusters with dedicated cluster leads, higher-level agents that review and consolidate recommendations, evidence traceability with numerical-claim validation, and evaluation of recommendation reliability and system behaviour.
 
 `Hierarchical Multi-Agent Systems` `AutoGen` `LLM Evaluation` `Evidence Grounding` `Decision Support`
 
@@ -213,183 +152,37 @@ Developing a hierarchical multi-agent system to structure evidence-based plannin
 
 ## TECHNICAL SKILLS
 
-### 01 / Programming Languages
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,pytorch,tensorflow,opencv,fastapi,flask,react,vite,tailwind,postgres,mysql,sqlite,supabase,git,github,docker,vscode,jupyter&perline=11"/>
+</div>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts&perline=6"/>
-</p>
+<br/>
 
-- Python
-- C++
-- Java
-- JavaScript
-- TypeScript
-- SQL
-
-### 02 / AI, Machine Learning & Deep Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=6"/>
-</p>
-
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Neural Networks
-- PyTorch
-- TensorFlow
-- Scikit-learn
-- NumPy
-- Pandas
-
-### 03 / LLM Engineering & Generative AI
-
-<p>
-<img src="https://img.shields.io/badge/Llama_3-0467DF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mistral-FF7000?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square"/>
-</p>
-
-- Large Language Model Integration
-- Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- Vector Embeddings
-- Semantic Search
-- Multi-Agent Systems
-- Agent Orchestration
-- LLM Fine-tuning Workflow Exposure
-- Bayesian Knowledge Tracing
-
-### 04 / Computer Vision & Image Processing
-
-- YOLOv8
-- OpenCV
-- ResNet50
-- Vision Transformers
-- VGG19
-- Object Detection
-- Image Classification
-- Feature Extraction
-- Content-Based Image Retrieval
-- Image Similarity Search
-
-### 05 / Backend Development & APIs
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask&perline=6"/>
-</p>
-
-- FastAPI
-- REST API Development
-- SQLAlchemy
-- Backend Application Architecture
-- API Integration
-- Asynchronous Workflows
-- Server-Sent Events (SSE)
-
-### 06 / Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite&perline=7"/>
-</p>
-
-- React
-- JavaScript
-- TypeScript
-- HTML5
-- CSS3
-- Tailwind CSS
-- Vite
-- Streamlit
-
-### 07 / Databases & Data Management
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&perline=6"/>
-</p>
-
-- PostgreSQL
-- MySQL
-- SQLite
-- Microsoft SQL Server
-- Supabase
-- Relational Database Design
-- SQL Querying
-- Vector Databases
-
-### 08 / Parallel & Systems Programming
-
-- CUDA
-- OpenMP
-- Pthreads
-- Parallel Computing
-- Concurrent Programming
-- Data Structures & Algorithms
-- Object-Oriented Programming
-
-### 09 / Developer Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,linux,jupyter&perline=7"/>
-</p>
-
-- Git & GitHub
-- Visual Studio Code
-- Visual Studio
-- Docker
-- Jupyter Notebook
-- Ollama
-- Google Colab
+| Area | Skills |
+|:--|:--|
+| **Languages** | Python · C++ · Java · JavaScript · TypeScript · SQL |
+| **AI / ML / DL** | Machine Learning · Deep Learning · Neural Networks · PyTorch · TensorFlow · Scikit-learn · NumPy · Pandas |
+| **LLM & GenAI** | LLM Integration · Prompt Engineering · RAG · Vector Embeddings · Semantic Search · Multi-Agent Systems · Agent Orchestration · Llama 3 · Mistral · Ollama · ChromaDB · Bayesian Knowledge Tracing |
+| **Computer Vision** | YOLOv8 · OpenCV · ResNet50 · Vision Transformers · VGG19 · Object Detection · Image Classification · Content-Based Image Retrieval |
+| **Backend & APIs** | FastAPI · REST APIs · SQLAlchemy · Async Workflows · Server-Sent Events (SSE) · API Integration |
+| **Frontend** | React · JavaScript · TypeScript · HTML5 · CSS3 · Tailwind CSS · Vite · Streamlit |
+| **Databases** | PostgreSQL · MySQL · SQLite · Microsoft SQL Server · Supabase · Relational Design · Vector Databases |
+| **Systems** | CUDA · OpenMP · Pthreads · Parallel & Concurrent Programming · Data Structures & Algorithms · OOP |
+| **Tools** | Git & GitHub · VS Code · Visual Studio · Docker · Jupyter · Google Colab |
 
 ---
 
 ## EDUCATION
 
-### Pakistan Institute of Engineering and Applied Sciences
-
-**BS Computer & Information Sciences**
-
-<sub>2023 – 2027 · Islamabad, Pakistan</sub>
-
-<img src="https://img.shields.io/badge/PIEAS-Undergraduate_Studies-1F6FEB?style=flat-square"/>
-
-Relevant academic areas:
-
-- Artificial Intelligence
-- Information Retrieval
-- Database Management Systems
-- Computer Vision
-- Parallel & Distributed Computing
-- Data Structures & Algorithms
-- Software Engineering
-- Computer Networks
-
----
-
-### Punjab Group of Colleges
-
-**FSc Pre-Engineering**
-
-<sub>2021 – 2023</sub>
-
-**991 / 1100 marks**
-
----
-
-## CERTIFICATIONS
+| | |
+|:--|:--|
+| **Pakistan Institute of Engineering and Applied Sciences (PIEAS)**<br/><sub>Islamabad, Pakistan · 2023 – 2027</sub> | **BS Computer & Information Sciences**<br/><sub>AI · Information Retrieval · Databases · Computer Vision · Parallel & Distributed Computing · Data Structures & Algorithms · Software Engineering · Computer Networks</sub> |
+| **Punjab Group of Colleges**<br/><sub>2021 – 2023</sub> | **FSc Pre-Engineering**<br/><sub>991 / 1100 marks</sub> |
 
 <details>
-<summary><b>View certifications and professional learning</b></summary>
+<summary><b>Certifications and professional learning</b></summary>
 
-- Google AI Professional Certificate — Google / Coursera
-- Prompt Engineering with OpenAI — Cognitive Class AI
-- Working with the OpenAI API — DataCamp
-- Understanding Machine Learning — DataCamp
-- Understanding AI — DataCamp
-- Intermediate Python — DataCamp
-- Intermediate SQL — DataCamp
-- Data Manipulation with pandas — DataCamp
+Google AI Professional Certificate (Google / Coursera) · Prompt Engineering with OpenAI (Cognitive Class AI) · Working with the OpenAI API, Understanding Machine Learning, Understanding AI, Intermediate Python, Intermediate SQL and Data Manipulation with pandas (DataCamp)
 
 </details>
 
@@ -409,10 +202,6 @@ Relevant academic areas:
 <br/><br/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=Uzayr-Ch&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uzayr-Ch&bg_color=0d1117&color=c9d1d9&line=2f81f7&point=48d6c8&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
 
 <br/><br/>
 
