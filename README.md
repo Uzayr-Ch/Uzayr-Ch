@@ -1,374 +1,182 @@
-
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Muhammad Uzair Warraich | AI and Backend Engineering"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=36&duration=3200&pause=900&color=00FFE0&center=true&vCenter=true&width=1000&height=70&lines=Muhammad+Uzair+Warraich;AI+%26+LLM+Engineering;RAG+and+Backend+Systems;Computer+Vision" alt="Muhammad Uzair Warraich"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/uzyr-chaudhary/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://uzayr-ch.github.io/Portfolio">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore-2386D1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="mailto:uzair2145819@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact-34495E?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=48D6C8&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Systems;Exploring+LLMs+%26+Multi-Agent+Architectures;Engineering+Reliable+Backend+Solutions" alt="Animated introduction"/>
+<a href="https://uzayr-ch.github.io/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Live-00FFE0?style=for-the-badge&logo=safari&logoColor=black&labelColor=0d1117"/></a>
+<a href="https://www.linkedin.com/in/uzyr-chaudhary/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+<a href="mailto:uzair2145819@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-F700FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+<img src="https://komarev.com/ghpvc/?username=Uzayr-Ch&style=for-the-badge&color=F700FF&label=PROFILE+VIEWS"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Uzayr-Ch&style=flat-square&color=2386D1&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/badge/PIEAS-BS_CIS_'27-00FFE0?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Internships-2-F700FF?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Based_in-Rawalpindi%2C_PK-00FFE0?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Status-Open_to_AI_roles-F700FF?style=flat-square&labelColor=0d1117"/>
 
 </div>
 
----
-
-<div align="center">
-
-<a href="#about">ABOUT</a> ·
-<a href="#experience">EXPERIENCE</a> ·
-<a href="#featured-projects">PROJECTS</a> ·
-<a href="#current-research">FYP</a> ·
-<a href="#technical-skills">SKILLS</a> ·
-<a href="#education">EDUCATION</a> ·
-<a href="#github-activity">GITHUB</a>
-
-</div>
+> [!TIP]
+> **Open to AI / LLM engineering and backend roles.** Final-year BS CIS student at PIEAS, graduating 2027.
 
 ---
 
-## ABOUT
+## About
 
-<img align="right" width="120" src="https://skillicons.dev/icons?i=python,cpp,java,react&perline=2" alt="Programming technologies"/>
+I am a final-year student at the Pakistan Institute of Engineering and Applied Sciences (PIEAS). I like building AI systems end to end: the model, the data feeding it, the API around it, and the screen someone ends up looking at. My favourite problem is making LLMs specific instead of generic, by grounding them in real data and keeping facts in code.
 
-I'm a final-year **BS Computer & Information Sciences student at Pakistan Institute of Engineering and Applied Sciences (PIEAS)**, interested in building practical software solutions using Artificial Intelligence, Large Language Models, and Backend Engineering.
-
-My interests lie in developing intelligent applications, designing multi-agent workflows, integrating LLMs with real-world systems, and building reliable backend architectures.
-
-**Areas of interest**
-
-- Artificial Intelligence & Machine Learning
-- Large Language Models and RAG
-- Hierarchical Multi-Agent Systems
-- Backend Engineering and API Development
-- Computer Vision and Intelligent Applications
-
-<br clear="right"/>
+```yaml
+education:   BS Computer & Information Sciences, PIEAS (Sep 2023 - May 2027)
+focus:       LLMs, RAG, backend APIs, computer vision
+languages:   Python, C++, Java, SQL
+tools:       FastAPI, SQLAlchemy, ChromaDB, Ollama, Groq, Supabase, PyTorch, TensorFlow, React
+spoken:      English (professional), Urdu (native)
+```
 
 ---
 
-## EXPERIENCE
+## Experience
 
-### AI Backend Intern
-**AIgilityX Arabia LLC FZ** · Hybrid
+<details open>
+<summary><b>AI Backend Intern, AIgilityX Arabia LLC FZ</b> · Jul - Aug 2026 (8 weeks) · Hybrid</summary>
+<br/>
 
-<sub>July 2026 – August 2026 · 8 Weeks</sub>
-
-- Contributed to backend development for AI-driven applications using Supabase.
-- Worked on multilingual dataset preparation and quality checks for LLM fine-tuning workflows.
+- Prepared multilingual datasets and ran quality checks for an LLM fine-tuning workflow.
 - Contributed to a Mistral-based fine-tuning workflow.
-- Helped develop backend control panels and dashboards.
+- Helped build backend control panels and dashboards on Supabase.
 
-<sub>TECHNOLOGIES</sub>
+`Python` `Supabase` `Mistral` `LLM fine-tuning` `Data processing`
 
-`Python` `Supabase` `Mistral` `LLM Fine-tuning` `Data Processing`
+</details>
 
----
+<details open>
+<summary><b>AI Intern, NASTP Alpha, Software Development Division</b> · 6 weeks · On-site, Rawalpindi</summary>
+<br/>
 
-### AI Intern
-**NASTP Alpha · Software Development Division** · On-site
+Worked on an ISO 9001:2015 Quality Management System (QMS) tool.
 
-<sub>July 2026 – August 2026 · 6 Weeks</sub>
+- Contributed to a controlled RAG pipeline: ChromaDB retrieves the exact clause text.
+- Worked on a deterministic Python rule engine that decides which clauses apply.
+- Python writes the auditable facts (numbers, clause references). A Llama 3 model run through Ollama drafts the prose only.
+- Worked on the FastAPI backend, SQLAlchemy models, multi-tenant access checks and the React review interface.
 
-Worked on an **ISO 9001:2015-aligned Quality Management System (QMS)**.
+`FastAPI` `ChromaDB` `Ollama` `Llama 3` `React` `SQLAlchemy`
 
-- Contributed to a controlled Retrieval-Augmented Generation pipeline using ChromaDB.
-- Worked on a deterministic Python clause-applicability rule engine.
-- Integrated Llama 3 through Ollama for AI-assisted drafting.
-- Worked with FastAPI backend services and a React-based review interface.
-- Contributed to SQLAlchemy integration and multi-tenant application controls.
-
-<sub>TECHNOLOGIES</sub>
-
-`Python` `FastAPI` `ChromaDB` `Ollama` `Llama 3` `React` `SQLAlchemy`
+</details>
 
 ---
 
-## FEATURED PROJECTS
+## Projects
 
-<div align="center">
-<sub>01 — FLAGSHIP ENGINEERING PROJECTS</sub>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 01. Automated QMS Engine
+### Sovereign QMS
+A personal project on the same problem as the NASTP work. Takes an organization from intake to an auditor-ready document set for ISO 9001 and ISO 14001. Rules decide which clauses apply, code inserts the facts, the LLM drafts narrative only. Every revision is kept under document control.
 
-<sub>AI-ASSISTED QUALITY MANAGEMENT SYSTEM</sub>
+**30** ISO 9001 documents · **18** ISO 14001 documents · **330+** offline tests (LLM mocked). Runs with a local model (Ollama) or a hosted one (Groq).
 
-An AI-assisted Quality Management System designed around ISO 9001:2015 workflows, combining controlled document retrieval with deterministic rule-based processing.
+`FastAPI` `SQLAlchemy` `ChromaDB` `React` `Docker`
 
-**Core engineering components**
+<sub>Private repository.</sub>
 
-- **Controlled RAG:** Retrieves relevant QMS documents and supporting context.
-- **Rule Engine:** Applies deterministic Python logic for clause applicability.
-- **LLM Integration:** Uses Llama 3 for drafting assistance.
-- **Human Review:** Keeps review and approval within the workflow.
-- **Backend Architecture:** API-driven application with database integration.
+</td>
+<td width="50%" valign="top">
 
-**Technology stack**
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square"/>
-</p>
-
----
-
-### 02. Adaptive E-Learning System
-
-<sub>INTELLIGENT MULTI-AGENT LEARNING PLATFORM</sub>
-
-An adaptive learning system that adjusts learning and revision activities according to the learner's estimated knowledge state.
-
-**Core engineering components**
-
-- **Multi-Agent Architecture:** Six autonomous agents organized around a Belief-Desire-Intention (BDI) architecture.
-- **Knowledge Modelling:** Bayesian Knowledge Tracing (BKT) estimates concept mastery.
-- **Intelligent Interaction:** LLM-based interaction supports the learning experience.
-- **Adaptive Revision:** Forgetting-curve-inspired scheduling helps organize revision activities.
-
-**Key concepts**
-
-<p>
-<img src="https://img.shields.io/badge/Multi--Agent-1F6FEB?style=flat-square"/>
-<img src="https://img.shields.io/badge/BDI-6E40C9?style=flat-square"/>
-<img src="https://img.shields.io/badge/Bayesian_Knowledge_Tracing-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLMs-34495E?style=flat-square"/>
-</p>
-
----
-
-## OTHER PROJECTS
-
-<details>
-<summary><b>Factory Compliance & AI Safety Monitor</b></summary>
-
-Computer-vision-based workplace safety monitoring concept using object detection and video processing to identify potential safety violations and surface alerts through a dashboard.
+### Factory Compliance & Alert Escalation
+Parses a safety policy PDF, detects violations in video with YOLOv8, classifies severity with a 3-layer matrix, escalates alerts, and stores SHA-256 signed event records (tamper-evident). Streamlit dashboard with five tabs.
 
 `YOLOv8` `OpenCV` `Streamlit` `SQLite`
 
-</details>
+[Repository](https://github.com/Uzayr-Ch/compliance-policy-detection)
 
-<details>
-<summary><b>Content-Based Image Retrieval (CBIR)</b></summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Image-search system exploring deep visual features, similarity measures, and efficient nearest-neighbour retrieval.
+### Content-Based Image Retrieval
+Image search over **25,144 images** from 4 benchmark datasets (Corel-1K/5K/10K, Caltech-101), comparing ResNet50 and ViT-B/16 features. ViT retrieved **about 2.5x faster on average**. Accuracy depends on the dataset: ViT led on Corel-1K (96.2% mAP), ResNet50 led on Corel-5K and Corel-10K. Streamlit app with optional FAISS search.
 
-`ResNet50` `Vision Transformer` `FAISS` `PyTorch` `OpenCV`
+`PyTorch` `FAISS` `Streamlit`
 
-</details>
+[Repository](https://github.com/Uzayr-Ch/CBIR_Project_Advanced)
 
-<details>
-<summary><b>Crop Disease Detection</b></summary>
+</td>
+<td width="50%" valign="top">
 
-Image-classification project exploring deep learning for identifying crop-disease categories from image data.
+### Multi-Agent Adaptive E-Learning
+Programming tutor with **6 cooperating agents** (coordinator, teaching, assessment, knowledge, recommendation, tutor). Bayesian Knowledge Tracing tracks what a learner knows, an exponential forgetting curve decays old knowledge, and Gemini writes lessons and quizzes. I am now rebuilding it as AdaptLearn (private).
 
-`VGG19` `Deep Learning` `Image Processing`
+`Flask` `React` `BKT` `Gemini`
 
-</details>
+[Repository](https://github.com/Uzayr-Ch/Multi-Agent_Adaptive_E-Learning_System_With_Knowledge_Tracing)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### Crop Disease Detector <sub>(team project)</sub>
+VGG19 transfer-learning classifier for leaf images: **14 classes, 13,024 images** (split 9,112 / 2,600 / 1,312). **91% accuracy** on the 2,600-image evaluation set (notebook classification report), best validation accuracy 93%. Served through a Flask web app. Built with Syed Darain Hyder Kazmi, who wrote most of the commits.
+
+`TensorFlow` `Keras` `Flask`
+
+[Repository](https://github.com/Uzayr-Ch/Crop-Disease-Detector)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## CURRENT RESEARCH
+## Skills
+
+| Area | What I use |
+|:--|:--|
+| LLMs | RAG, prompt design, Mistral fine-tuning (internship), Ollama, Groq, Gemini |
+| Backend | FastAPI, SQLAlchemy, Alembic, REST, Docker |
+| Data | PostgreSQL, SQLite, ChromaDB, FAISS, Supabase |
+| Vision | YOLOv8, ResNet50, ViT, VGG19, OpenCV |
+| Frontend | React, Vite, Tailwind |
+| Parallel computing | CUDA, OpenMP, Pthreads (coursework) |
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/FINAL_YEAR_PROJECT-IN_PROGRESS-1F6FEB?style=for-the-badge"/>
-
-</div>
-
-### Hierarchical Multi-Agent System for QS Ranking Decision Support
-
-Developing a hierarchical multi-agent system to structure evidence-based planning around QS university ranking indicators.
-
-**System architecture**
-
-- Nine indicator-focused agents, each responsible for a QS ranking indicator.
-- Three coordinating clusters with dedicated cluster leads.
-- Higher-level agents review and consolidate recommendations.
-- Evidence traceability and numerical-claim validation.
-- Evaluation of recommendation reliability and system behaviour.
-
-**Research focus**
-
-`Hierarchical Multi-Agent Systems` `AutoGen` `LLM Evaluation` `Evidence Grounding` `Decision Support`
-
----
-
-## TECHNICAL SKILLS
-
-## TECHNICAL SKILLS
-
-**AI / Machine Learning**  
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=6"/>
-</p>
-
-`PyTorch` · `TensorFlow` · `Scikit-learn` · `NumPy` · `Pandas` · `Deep Learning` · `Neural Networks`
-
-**LLM Engineering & Multi-Agent Systems**  
-<p>
-<img src="https://img.shields.io/badge/Llama_3-0467DF?style=flat-square"/>
-<img src="https://img.shields.io/badge/Mistral-FF7000?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square"/>
-</p>
-
-`RAG` · `Prompt Engineering` · `Llama 3` · `Mistral` · `Ollama` · `ChromaDB` · `Agent Orchestration` · `LLM Fine-tuning Workflows`
-
-**Backend & API Development**  
-
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask&perline=6"/>
-</p>
-
-`Python` · `FastAPI` · `Flask` · `REST APIs` · `SQLAlchemy` · `Supabase`
-
-**Frontend Development**  
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,vite&perline=7"/>
-</p>
-
-`React` · `JavaScript` · `TypeScript` · `HTML5` · `CSS3` · `Tailwind CSS` · `Streamlit`
-
-**Computer Vision**  
-`OpenCV` · `YOLOv8` · `ResNet50` · `Vision Transformers` · `VGG19` · `FAISS` · `Image Retrieval`
-
-**Databases**  
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase&perline=6"/>
-</p>
-
-`PostgreSQL` · `MySQL` · `SQLite` · `Microsoft SQL Server` · `Vector Databases`
-
-**Programming & Systems**
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts&perline=6"/>
-</p>
-
-`Python` · `C++` · `Java` · `SQL` · `CUDA` · `OpenMP` · `Pthreads` · `Data Structures & Algorithms`
-
-**Tools & Platforms**  
-`Git` · `GitHub` · `VS Code` · `Docker` · `Linux` · `Jupyter Notebook` · `Google Colab`
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,docker,linux,jupyter&perline=7"/>
-</p>
-
-
-
----
-
-## EDUCATION
-
-### Pakistan Institute of Engineering and Applied Sciences
-
-**BS Computer & Information Sciences**
-
-<sub>2023 – 2027 · Islamabad, Pakistan</sub>
-
-<img src="https://img.shields.io/badge/PIEAS-Undergraduate_Studies-1F6FEB?style=flat-square"/>
-
-Relevant academic areas:
-
-- Artificial Intelligence
-- Information Retrieval
-- Database Management Systems
-- Computer Vision
-- Parallel & Distributed Computing
-- Data Structures & Algorithms
-- Software Engineering
-- Computer Networks
-
----
-
-### Punjab Group of Colleges
-
-**FSc Pre-Engineering**
-
-<sub>2021 – 2023</sub>
-
-**991 / 1100 marks**
-
----
-
-## CERTIFICATIONS
-
-<details>
-<summary><b>View certifications and professional learning</b></summary>
-
-- Google AI Professional Certificate — Google / Coursera
-- Prompt Engineering with OpenAI — Cognitive Class AI
-- Working with the OpenAI API — DataCamp
-- Understanding Machine Learning — DataCamp
-- Understanding AI — DataCamp
-- Intermediate Python — DataCamp
-- Intermediate SQL — DataCamp
-- Data Manipulation with pandas — DataCamp
-
-</details>
-
----
-
-## GITHUB ACTIVITY
-
-<div align="center">
-
-<a href="https://github.com/Uzayr-Ch">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Uzayr-Ch&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/Uzayr-Ch">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages"/>
-</a>
-
-<br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Uzayr-Ch&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uzayr-Ch&bg_color=0d1117&color=c9d1d9&line=2f81f7&point=48d6c8&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
-
-<br/><br/>
-
-<img width="96%" src="https://raw.githubusercontent.com/Uzayr-Ch/Uzayr-Ch/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake"/>
+<img src="https://skillicons.dev/icons?i=py,cpp,java,fastapi,postgres,sqlite,supabase,pytorch,tensorflow,opencv,react,vite,tailwind,docker,git,github&theme=dark"/>
 
 </div>
 
 ---
 
+## Certifications
+
+- Google AI Professional Certificate (Coursera / Google)
+- Prompt Engineering with OpenAI (Cognitive Class AI)
+- Working with the OpenAI API, Understanding Machine Learning, Understanding AI, Intermediate Python, Intermediate SQL, Data Manipulation with pandas (DataCamp)
+
+---
+
+## GitHub stats
+
 <div align="center">
-
-### LET'S CONNECT
-
-Building, learning, and exploring what's possible with technology.
-
-<a href="https://www.linkedin.com/in/uzyr-chaudhary/">LinkedIn</a> ·
-<a href="https://uzayr-ch.github.io/Portfolio">Portfolio</a> ·
-<a href="mailto:uzair2145819@gmail.com">Email</a>
-
+<a href="https://github.com/Uzayr-Ch"><img src="https://ghchart.rshah.org/00FFE0/Uzayr-Ch" alt="Contribution calendar" width="100%"/></a>
 <br/>
+<img src="https://streak-stats.demolab.com/?user=Uzayr-Ch&hide_border=true&background=0d1117&stroke=00FFE0&ring=F700FF&fire=F700FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FFE0&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak"/>
+<br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Uzayr-Ch&theme=tokyonight&bg_color=0d1117" alt="Profile details" width="100%"/>
+</div>
 
-<sub>Designed with curiosity. Built with code.</sub>
+> [!NOTE]
+> Several of my repositories are private, so these cards count only part of my work.
+
+---
+
+<div align="center">
+
+<sub>Always a student, always building.</sub>
 
 </div>
