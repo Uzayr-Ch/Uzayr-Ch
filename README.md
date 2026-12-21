@@ -22,6 +22,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=Uzayr-Ch&style=flat-square&color=2386D1&label=PROFILE+VIEWS"/>
 
+<p><b>Muhammad Uzair Warraich</b> · AI and LLM engineering: RAG systems, FastAPI backends, multi-agent workflows and computer vision<br/>BS Computer &amp; Information Sciences, PIEAS (2027) · Rawalpindi, Pakistan</p>
+
 </div>
 
 ---
@@ -91,11 +93,11 @@ Worked on an **ISO 9001:2015-aligned Quality Management System (QMS)**: contribu
 <tr>
 <td valign="top">
 
-**Automated QMS Engine** · <sub>AI-ASSISTED QUALITY MANAGEMENT SYSTEM</sub>
+**Sovereign QMS** · <sub>AI-ASSISTED ISO DOCUMENTATION AND CERTIFICATION READINESS</sub>
 
-An AI-assisted Quality Management System designed around ISO 9001:2015 workflows, combining controlled document retrieval with deterministic rule-based processing.
+Takes an organization from a short intake to an approved, auditor-ready document set for ISO 9001 and ISO 14001. Rules decide which clauses apply, code inserts the facts, and the language model drafts the narrative only. Every revision stays under document control.
 
-**Built with:** Controlled RAG for document retrieval · a deterministic Python rule engine for clause applicability · Llama 3 for drafting assistance · human review and approval in the workflow · an API-driven backend with database integration.
+**30** ISO 9001 documents · **18** ISO 14001 documents · **330+** automated tests with the model mocked · runs with a local model (Ollama) or a hosted one (Groq) · <sub>private repository</sub>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -113,10 +115,9 @@ An AI-assisted Quality Management System designed around ISO 9001:2015 workflows
 
 An adaptive learning system that adjusts learning and revision activities according to the learner's estimated knowledge state.
 
-**Built with:** six autonomous agents organized around a Belief-Desire-Intention (BDI) architecture · Bayesian Knowledge Tracing (BKT) to estimate concept mastery · LLM-based interaction · forgetting-curve-inspired scheduling for revision.
+**Built with:** six cooperating agents (coordinator, teaching, assessment, knowledge, recommendation, tutor) · Bayesian Knowledge Tracing (BKT) to estimate concept mastery · a forgetting curve that decays old knowledge · lessons and quizzes written with Google Gemini. [Repository](https://github.com/Uzayr-Ch/Multi-Agent_Adaptive_E-Learning_System_With_Knowledge_Tracing)
 
 <img src="https://img.shields.io/badge/Multi--Agent-1F6FEB?style=flat-square"/>
-<img src="https://img.shields.io/badge/BDI-6E40C9?style=flat-square"/>
 <img src="https://img.shields.io/badge/Bayesian_Knowledge_Tracing-238636?style=flat-square"/>
 <img src="https://img.shields.io/badge/LLMs-34495E?style=flat-square"/>
 
@@ -128,9 +129,9 @@ An adaptive learning system that adjusts learning and revision activities accord
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| **Factory Compliance & AI Safety Monitor** | Computer-vision workplace safety monitoring concept: detects potential violations in video and surfaces alerts on a dashboard | `YOLOv8` `OpenCV` `Streamlit` `SQLite` |
-| **Content-Based Image Retrieval** | Image search exploring deep visual features, similarity measures and efficient nearest-neighbour retrieval | `ResNet50` `ViT` `FAISS` `PyTorch` |
-| **Crop Disease Detection** | Image classification of crop-disease categories with deep learning | `VGG19` `Deep Learning` |
+| [**Factory Compliance & AI Safety Monitor**](https://github.com/Uzayr-Ch/compliance-policy-detection) | Workplace safety monitoring: detects potential violations in video, raises alerts on a dashboard and keeps SHA-256 signed records | `YOLOv8` `OpenCV` `Streamlit` `SQLite` |
+| [**Content-Based Image Retrieval**](https://github.com/Uzayr-Ch/CBIR_Project_Advanced) | Image search over 25,144 images from 4 benchmark datasets; ViT-B/16 retrieved about 2.5x faster on average than ResNet50 | `ResNet50` `ViT` `FAISS` `PyTorch` |
+| [**Crop Disease Detection**](https://github.com/Uzayr-Ch/Crop-Disease-Detector) (team project with Syed Darain Hyder Kazmi) | Leaf-image classifier: 14 classes, 13,024 images, 91% accuracy on the 2,600-image evaluation set | `VGG19` `TensorFlow` `Flask` |
 
 ---
 
@@ -176,7 +177,7 @@ Developing a hierarchical multi-agent system to structure evidence-based plannin
 
 | | |
 |:--|:--|
-| **Pakistan Institute of Engineering and Applied Sciences (PIEAS)**<br/><sub>Islamabad, Pakistan · 2023 – 2027</sub> | **BS Computer & Information Sciences**<br/><sub>AI · Information Retrieval · Databases · Computer Vision · Parallel & Distributed Computing · Data Structures & Algorithms · Software Engineering · Computer Networks</sub> |
+| **Pakistan Institute of Engineering and Applied Sciences (PIEAS)**<br/><sub>Islamabad, Pakistan · 2023 – 2027</sub> | **BS Computer & Information Sciences** · CGPA 3.63 / 4.00<br/><sub>AI · Information Retrieval · Databases · Computer Vision · Parallel & Distributed Computing · Data Structures & Algorithms · Software Engineering · Computer Networks</sub> |
 | **Punjab Group of Colleges**<br/><sub>2021 – 2023</sub> | **FSc Pre-Engineering**<br/><sub>991 / 1100 marks</sub> |
 
 <details>
