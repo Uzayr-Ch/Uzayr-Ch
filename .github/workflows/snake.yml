@@ -22,7 +22,7 @@ jobs:
           github_user_name: Uzayr-Ch
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2379c0ff&color_dots=%2321262d,%230a3d62,%231158a8,%231f6feb,%2358a6ff
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%23ffa657&color_dots=%2321262d,%230a3d62,%231158a8,%231f6feb,%2358a6ff
 
       - name: Frame the snake in a blue card
         run: |
