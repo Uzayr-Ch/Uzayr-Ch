@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Muhammad Uzair Warraich | AI and Backend Engineering"/>
+<img src="assets/profile-hero.svg?v=2" width="100%" alt="Muhammad Uzair Warraich | AI and Backend Engineering"/>
 
 <br/>
 
@@ -175,7 +175,7 @@ Developing a hierarchical multi-agent system to structure evidence-based plannin
 
 ## EDUCATION
 
-| | |
+| Institution | Programme |
 |:--|:--|
 | **Pakistan Institute of Engineering and Applied Sciences (PIEAS)**<br/><sub>Islamabad, Pakistan · 2023 – 2027</sub> | **BS Computer & Information Sciences** · CGPA 3.63 / 4.00<br/><sub>AI · Information Retrieval · Databases · Computer Vision · Parallel & Distributed Computing · Data Structures & Algorithms · Software Engineering · Computer Networks</sub> |
 | **Punjab Group of Colleges**<br/><sub>2021 – 2023</sub> | **FSc Pre-Engineering**<br/><sub>991 / 1100 marks</sub> |
@@ -194,10 +194,10 @@ Google AI Professional Certificate (Google / Coursera) · Prompt Engineering wit
 <div align="center">
 
 <a href="https://github.com/Uzayr-Ch">
-<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Uzayr-Ch&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&border_color=58a6ff&border_radius=6" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Uzayr-Ch&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&border_color=58a6ff&border_radius=6" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/Uzayr-Ch">
-<img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&border_color=58a6ff&border_radius=6" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&border_color=58a6ff&border_radius=6" alt="Top languages"/>
 </a>
 
 <br/><br/>
