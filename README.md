@@ -193,16 +193,28 @@ Google AI Professional Certificate (Google / Coursera) · Prompt Engineering wit
 
 <div align="center">
 
+<code>uzayr@github:~$ git stats --summary</code>
+
+<br/><br/>
+
 <a href="https://github.com/Uzayr-Ch">
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Uzayr-Ch&show_icons=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Uzayr-Ch&show_icons=true&rank_icon=github&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&border_color=58a6ff&border_radius=6" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/Uzayr-Ch">
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&langs_count=8&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff&border_color=58a6ff&border_radius=6" alt="Top languages"/>
 </a>
 
 <br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Uzayr-Ch&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
+<code>uzayr@github:~$ tail -f activity.log</code>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uzayr-Ch&bg_color=0d1117&color=58a6ff&line=58a6ff&point_color=ffffff&area=true&area_color=58a6ff&title_color=58a6ff&hide_border=false&border_color=58a6ff&custom_title=contribution%20activity&radius=6" alt="Contribution activity graph"/>
+
+<br/><br/>
+
+<img width="495" src="https://streak-stats.demolab.com?user=Uzayr-Ch&background=0D1117&border=58A6FF&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&border_radius=6&hide_border=false" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
