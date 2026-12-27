@@ -16,7 +16,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=48D6C8&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Systems;Exploring+LLMs+%26+Multi-Agent+Architectures;Engineering+Reliable+Backend+Solutions" alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=750&lines=Building+Practical+AI+Systems;Exploring+LLMs+%26+Multi-Agent+Architectures;Engineering+Reliable+Backend+Solutions" alt="Animated introduction"/>
 
 <br/>
 
