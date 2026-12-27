@@ -210,7 +210,7 @@ Google AI Professional Certificate (Google / Coursera) · Prompt Engineering wit
 
 <br/><br/>
 
-<img width="96%" src="https://raw.githubusercontent.com/Uzayr-Ch/Uzayr-Ch/output/github-contribution-grid-snake-dark.svg?v=20261227" alt="Animated contribution snake"/>
+<img width="96%" src="https://raw.githubusercontent.com/Uzayr-Ch/Uzayr-Ch/output/github-contribution-grid-snake-dark.svg?v=20261227b" alt="Animated contribution snake"/>
 
 </div>
 
