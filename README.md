@@ -194,10 +194,10 @@ Google AI Professional Certificate (Google / Coursera) · Prompt Engineering wit
 <div align="center">
 
 <a href="https://github.com/Uzayr-Ch">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Uzayr-Ch&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Uzayr-Ch&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/Uzayr-Ch">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Uzayr-Ch&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top languages"/>
 </a>
 
 <br/><br/>
