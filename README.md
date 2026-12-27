@@ -76,17 +76,7 @@ My interests lie in developing intelligent applications, designing multi-agent w
 
 ## CURRENT RESEARCH
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/FINAL_YEAR_PROJECT-IN_PROGRESS-1F6FEB?style=for-the-badge"/>
-
-</div>
-
-**Hierarchical Multi-Agent System for QS Ranking Decision Support**
-
-Developing a hierarchical multi-agent system to structure evidence-based planning around QS university ranking indicators: nine indicator-focused agents (one per QS indicator), three coordinating clusters with dedicated cluster leads, higher-level agents that review and consolidate recommendations, evidence traceability with numerical-claim validation, and evaluation of recommendation reliability and system behaviour.
-
-`Hierarchical Multi-Agent Systems` `AutoGen` `LLM Evaluation` `Evidence Grounding` `Decision Support`
+<p align="center"><img src="assets/cards/fyp.svg?v=1" width="100%" alt="FINAL YEAR PROJECT, IN PROGRESS. Hierarchical Multi-Agent System for QS Ranking Decision Support. Developing a hierarchical multi-agent system to structure evidence-based planning around QS university ranking indicators: nine indicator-focused agents (one per QS indicator), three coordinating clusters with dedicated cluster leads, higher-level agents that review and consolidate recommendations, evidence traceability with numerical-claim validation, and evaluation of recommendation reliability and system behaviour. Hierarchical Multi-Agent Systems, AutoGen, LLM Evaluation, Evidence Grounding, Decision Support"/></p>
 
 ---
 
