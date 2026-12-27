@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg?v=2" width="100%" alt="Muhammad Uzair Warraich | AI and Backend Engineering"/>
+<img src="assets/profile-hero.svg?v=3" width="100%" alt="Muhammad Uzair Warraich | AI and Backend Engineering"/>
 
 <br/>
 
