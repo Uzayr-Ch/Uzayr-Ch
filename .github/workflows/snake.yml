@@ -24,6 +24,33 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2379c0ff&color_dots=%2321262d,%230a3d62,%231158a8,%231f6feb,%2358a6ff
 
+      - name: Frame the snake in a blue card
+        run: |
+          python3 - dist/github-contribution-grid-snake.svg dist/github-contribution-grid-snake-dark.svg <<'PY'
+          import re
+          import sys
+
+          PAD = 18
+          for path in sys.argv[1:]:
+              s = open(path, encoding="utf-8").read()
+              m = re.search(r'viewBox="(-?[\d.]+) (-?[\d.]+) ([\d.]+) ([\d.]+)"', s)
+              if not m:
+                  sys.exit("no viewBox in " + path)
+              x, y, w, h = (float(v) for v in m.groups())
+              nx, ny, nw, nh = x - PAD, y - PAD, w + 2 * PAD, h + 2 * PAD
+              s = s.replace(m.group(0), 'viewBox="%g %g %g %g"' % (nx, ny, nw, nh), 1)
+              s = re.sub(r'(<svg[^>]*?)\swidth="[\d.]+"', r'\1 width="%g"' % nw, s, count=1)
+              s = re.sub(r'(<svg[^>]*?)\sheight="[\d.]+"', r'\1 height="%g"' % nh, s, count=1)
+              rect = (
+                  '<rect x="%g" y="%g" width="%g" height="%g" rx="8" fill="#0d1117" '
+                  'stroke="#58a6ff" stroke-width="2"/>' % (nx + 1, ny + 1, nw - 2, nh - 2)
+              )
+              end = s.index(">", s.index("<svg")) + 1
+              s = s[:end] + rect + s[end:]
+              open(path, "w", encoding="utf-8").write(s)
+              print("framed", path, "viewBox", nx, ny, nw, nh)
+          PY
+
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v5
         with:
