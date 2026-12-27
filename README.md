@@ -202,7 +202,7 @@ Google AI Professional Certificate (Google / Coursera) · Prompt Engineering wit
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uzayr-Ch&bg_color=0d1117&color=58a6ff&line=58a6ff&point_color=ffffff&area=true&area_color=58a6ff&title_color=58a6ff&hide_border=false&border_color=58a6ff&custom_title=contribution%20activity&radius=6" alt="Contribution activity graph"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Uzayr-Ch&bg_color=0d1117&color=58a6ff&line=58a6ff&point=79c0ff&area=true&area_color=58a6ff&title_color=58a6ff&hide_border=false&border_color=58a6ff&custom_title=contribution%20activity&radius=6" alt="Contribution activity graph"/>
 
 <br/><br/>
 
