@@ -58,80 +58,19 @@ My interests lie in developing intelligent applications, designing multi-agent w
 
 ## EXPERIENCE
 
-<table>
-<tr>
-<td valign="top">
-
-**AI Backend Intern** · AIgilityX Arabia LLC FZ · Hybrid<br/>
-<sub>July 2026 – August 2026 · 8 weeks</sub>
-
-Contributed to backend development for AI-driven applications using Supabase, prepared multilingual datasets and ran quality checks for LLM fine-tuning workflows, contributed to a Mistral-based fine-tuning workflow, and helped develop backend control panels and dashboards.
-
-`Python` `Supabase` `Mistral` `LLM Fine-tuning` `Data Processing`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**AI Intern** · NASTP Alpha, Software Development Division · On-site<br/>
-<sub>July 2026 – August 2026 · 6 weeks</sub>
-
-Worked on an **ISO 9001:2015-aligned Quality Management System (QMS)**: contributed to a controlled Retrieval-Augmented Generation pipeline using ChromaDB, worked on a deterministic Python clause-applicability rule engine, integrated Llama 3 through Ollama for AI-assisted drafting, worked with FastAPI backend services and a React-based review interface, and contributed to SQLAlchemy integration and multi-tenant application controls.
-
-`Python` `FastAPI` `ChromaDB` `Ollama` `Llama 3` `React` `SQLAlchemy`
-
-</td>
-</tr>
-</table>
+<p align="center"><img src="assets/cards/experience.svg?v=1" width="100%" alt="AI Backend Intern AIgilityX Arabia LLC FZ Â· Hybrid July 2026 â€“ August 2026 Â· 8 weeks Contributed to backend development for AI-driven applications using Supabase, prepared multilingual datasets and ran quality checks for LLM fine-tuning workflows, contributed to a Mistral-based fine-tuning workflow, and helped develop backend control panels and dashboards. Python Supabase Mistral LLM Fine-tuning Data Processing AI Intern NASTP Alpha, Software Development Division Â· On-site July 2026 â€“ August 2026 Â· 6 weeks Worked on an ISO 9001:2015-aligned Quality Management System (QMS): contributed to a controlled Retrieval-Augmented Generation pipeline using ChromaDB, worked on a deterministic Python clause-applicability rule engine, integrated Llama 3 through Ollama for AI-assisted drafting, worked with FastAPI backend services and a React-based review interface, and contributed to SQLAlchemy integration and multi-tenant application controls. Python FastAPI ChromaDB Ollama Llama 3 React SQLAlchemy"/></p>
 
 ---
 
 ## FEATURED PROJECTS
 
-<table>
-<tr>
-<td valign="top">
-
-**Sovereign QMS** · <sub>AI-ASSISTED ISO DOCUMENTATION AND CERTIFICATION READINESS</sub>
-
-Takes an organization from a short intake to an approved, auditor-ready document set for ISO 9001 and ISO 14001. Rules decide which clauses apply, code inserts the facts, and the language model drafts the narrative only. Every revision stays under document control.
-
-**30** ISO 9001 documents · **18** ISO 14001 documents · **330+** automated tests with the model mocked · runs with a local model (Ollama) or a hosted one (Groq) · <sub>private repository</sub>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-5B4BDB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square"/>
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**Adaptive E-Learning System** · <sub>INTELLIGENT MULTI-AGENT LEARNING PLATFORM</sub>
-
-An adaptive learning system that adjusts learning and revision activities according to the learner's estimated knowledge state.
-
-**Built with:** six cooperating agents (coordinator, teaching, assessment, knowledge, recommendation, tutor) · Bayesian Knowledge Tracing (BKT) to estimate concept mastery · a forgetting curve that decays old knowledge · lessons and quizzes written with Google Gemini. [Repository](https://github.com/Uzayr-Ch/Multi-Agent_Adaptive_E-Learning_System_With_Knowledge_Tracing)
-
-<img src="https://img.shields.io/badge/Multi--Agent-1F6FEB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Bayesian_Knowledge_Tracing-238636?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLMs-34495E?style=flat-square"/>
-
-</td>
-</tr>
-</table>
+<p align="center"><img src="assets/cards/featured.svg?v=1" width="100%" alt="Sovereign QMS AI-ASSISTED ISO DOCUMENTATION AND CERTIFICATION READINESS Takes an organization from a short intake to an approved, auditor-ready document set for ISO 9001 and ISO 14001. Rules decide which clauses apply, code inserts the facts, and the language model drafts the narrative only. Every revision stays under document control. 30 ISO 9001 documents Â· 18 ISO 14001 documents Â· 330+ automated tests with the model mocked Â· runs with a local model (Ollama) or a hosted one (Groq) Â· private repository Python FastAPI ChromaDB Ollama React SQLAlchemy Adaptive E-Learning System INTELLIGENT MULTI-AGENT LEARNING PLATFORM An adaptive learning system that adjusts learning and revision activities according to the learner's estimated knowledge state. Built with: six cooperating agents (coordinator, teaching, assessment, knowledge, recommendation, tutor) Â· Bayesian Knowledge Tracing (BKT) to estimate concept mastery Â· a forgetting curve that decays old knowledge Â· lessons and quizzes written with Google Gemini. private repository Multi-Agent Bayesian Knowledge Tracing LLMs"/></p>
 
 ### Other projects
 
-| Project | What it is | Stack |
-|:--|:--|:--|
-| [**Factory Compliance & AI Safety Monitor**](https://github.com/Uzayr-Ch/compliance-policy-detection) | Workplace safety monitoring: detects potential violations in video, raises alerts on a dashboard and keeps SHA-256 signed records | `YOLOv8` `OpenCV` `Streamlit` `SQLite` |
-| [**Content-Based Image Retrieval**](https://github.com/Uzayr-Ch/CBIR_Project_Advanced) | Image search over 25,144 images from 4 benchmark datasets; ViT-B/16 retrieved about 2.5x faster on average than ResNet50 | `ResNet50` `ViT` `FAISS` `PyTorch` |
-| [**Crop Disease Detection**](https://github.com/Uzayr-Ch/Crop-Disease-Detector) (team project with Syed Darain Hyder Kazmi) | Leaf-image classifier: 14 classes, 13,024 images, 91% accuracy on the 2,600-image evaluation set | `VGG19` `TensorFlow` `Flask` |
+<p align="center"><img src="assets/cards/other-projects.svg?v=1" width="100%" alt="PROJECT | WHAT IT IS | STACK Factory Compliance &amp; AI Safety Monitor Workplace safety monitoring: detects potential violations in video, raises alerts on a dashboard and keeps SHA-256 signed records YOLOv8 OpenCV Streamlit SQLite Content-Based Image Retrieval Image search over 25,144 images from 4 benchmark datasets; ViT-B/16 retrieved about 2.5x faster on average than ResNet50 ResNet50 ViT FAISS PyTorch Crop Disease Detection (team project with Syed Darain Hyder Kazmi) Leaf-image classifier: 14 classes, 13,024 images, 91% accuracy on the 2,600-image evaluation set VGG19 TensorFlow Flask"/></p>
+
+<p align="center"><sub>Repositories: <a href="https://github.com/Uzayr-Ch/compliance-policy-detection">Factory Compliance &amp; AI Safety Monitor</a> · <a href="https://github.com/Uzayr-Ch/CBIR_Project_Advanced">Content-Based Image Retrieval</a> · <a href="https://github.com/Uzayr-Ch/Crop-Disease-Detector">Crop Disease Detection</a></sub></p>
 
 ---
 
@@ -159,26 +98,13 @@ Developing a hierarchical multi-agent system to structure evidence-based plannin
 
 <br/>
 
-| Area | Skills |
-|:--|:--|
-| **Languages** | Python · C++ · Java · JavaScript · TypeScript · SQL |
-| **AI / ML / DL** | Machine Learning · Deep Learning · Neural Networks · PyTorch · TensorFlow · Scikit-learn · NumPy · Pandas |
-| **LLM & GenAI** | LLM Integration · Prompt Engineering · RAG · Vector Embeddings · Semantic Search · Multi-Agent Systems · Agent Orchestration · Llama 3 · Mistral · Ollama · ChromaDB · Bayesian Knowledge Tracing |
-| **Computer Vision** | YOLOv8 · OpenCV · ResNet50 · Vision Transformers · VGG19 · Object Detection · Image Classification · Content-Based Image Retrieval |
-| **Backend & APIs** | FastAPI · REST APIs · SQLAlchemy · Async Workflows · Server-Sent Events (SSE) · API Integration |
-| **Frontend** | React · JavaScript · TypeScript · HTML5 · CSS3 · Tailwind CSS · Vite · Streamlit |
-| **Databases** | PostgreSQL · MySQL · SQLite · Microsoft SQL Server · Supabase · Relational Design · Vector Databases |
-| **Systems** | CUDA · OpenMP · Pthreads · Parallel & Concurrent Programming · Data Structures & Algorithms · OOP |
-| **Tools** | Git & GitHub · VS Code · Visual Studio · Docker · Jupyter · Google Colab |
+<p align="center"><img src="assets/cards/skills.svg?v=1" width="100%" alt="Technical skills. Languages: Python Â· C++ Â· Java Â· JavaScript Â· TypeScript Â· SQL. AI / ML / DL: Machine Learning Â· Deep Learning Â· Neural Networks Â· PyTorch Â· TensorFlow Â· Scikit-learn Â· NumPy Â· Pandas. LLM &amp; GenAI: LLM Integration Â· Prompt Engineering Â· RAG Â· Vector Embeddings Â· Semantic Search Â· Multi-Agent Systems Â· Agent Orchestration Â· Llama 3 Â· Mistral Â· Ollama Â· ChromaDB Â· Bayesian Knowledge Tracing. Computer Vision: YOLOv8 Â· OpenCV Â· ResNet50 Â· Vision Transformers Â· VGG19 Â· Object Detection Â· Image Classification Â· Content-Based Image Retrieval. Backend &amp; APIs: FastAPI Â· REST APIs Â· SQLAlchemy Â· Async Workflows Â· Server-Sent Events (SSE) Â· API Integration. Frontend: React Â· JavaScript Â· TypeScript Â· HTML5 Â· CSS3 Â· Tailwind CSS Â· Vite Â· Streamlit. Databases: PostgreSQL Â· MySQL Â· SQLite Â· Microsoft SQL Server Â· Supabase Â· Relational Design Â· Vector Databases. Systems: CUDA Â· OpenMP Â· Pthreads Â· Parallel &amp; Concurrent Programming Â· Data Structures &amp; Algorithms Â· OOP. Tools: Git &amp; GitHub Â· VS Code Â· Visual Studio Â· Docker Â· Jupyter Â· Google Colab"/></p>
 
 ---
 
 ## EDUCATION
 
-| Institution | Programme |
-|:--|:--|
-| **Pakistan Institute of Engineering and Applied Sciences (PIEAS)**<br/><sub>Islamabad, Pakistan · 2023 – 2027</sub> | **BS Computer & Information Sciences** · CGPA 3.63 / 4.00<br/><sub>AI · Information Retrieval · Databases · Computer Vision · Parallel & Distributed Computing · Data Structures & Algorithms · Software Engineering · Computer Networks</sub> |
-| **Punjab Group of Colleges**<br/><sub>2021 – 2023</sub> | **FSc Pre-Engineering**<br/><sub>991 / 1100 marks</sub> |
+<p align="center"><img src="assets/cards/education.svg?v=1" width="100%" alt="Education. Pakistan Institute of Engineering and Applied Sciences (PIEAS), Islamabad, Pakistan Â· 2023 â€“ 2027. BS Computer &amp; Information Sciences Â· CGPA 3.63 / 4.00, AI Â· Information Retrieval Â· Databases Â· Computer Vision Â· Parallel &amp; Distributed Computing Â· Data Structures &amp; Algorithms Â· Software Engineering Â· Computer Networks. Punjab Group of Colleges, 2021 â€“ 2023. FSc Pre-Engineering, 991 / 1100 marks"/></p>
 
 <details>
 <summary><b>Certifications and professional learning</b></summary>
